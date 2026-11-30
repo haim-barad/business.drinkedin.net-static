@@ -40,7 +40,7 @@ export const SELF_SERVE_OFFERS = {
     // TODO: paste the existing buy.stripe.com list-match Payment Link when live.
     paymentLink: "",
     blurb:
-      "Upload an account list and receive a matched extract from the registers DrinkedIn already publishes. A free preview of a few rows comes first; the full file is sold through a Payment Link once one is configured.",
+      "Upload an account list and see how many rows match an official licence register, including how many matched rows have a lapsed, expired or missing licence. A free preview of a few rows comes first; the full matched file unlocks after payment on the scan page, which shows the price.",
   },
   outlet_density: {
     id: "outlet-density",
@@ -51,7 +51,7 @@ export const SELF_SERVE_OFFERS = {
     // TODO: paste an existing Academic, Government, or Commercial buy.stripe.com Payment Link when live.
     paymentLink: "",
     blurb:
-      "A one-off extract of on-premise outlets (bars, pubs and similar) taken from official licence registers. Each row has the outlet's coordinates, its licence source, and the date we last read that register, so you can say it was on the register as of that date. A methods note comes with the file. Nothing in the extract is an estimate, and no per-capita figure is supplied. Three tiers, one price each: Academic, Government and Commercial; prices are listed on the order page. After payment the extract is generated for your order from the existing extract script. It is not delivered automatically by the order page. Fulfilment stays manual.",
+      "A one-off extract of on-premise outlets (bars, pubs and similar) taken from official licence registers. Each row has the outlet's coordinates, its licence source, and the date we last read that register, so you can say it was on the register as of that date. A methods note comes with the file. Nothing in the extract is an estimate, and no per-capita figure is supplied. Three tiers, one price each: Academic, Government and Commercial; prices are listed on the order page. Each extract is prepared for your order after payment, so it is not an instant download. Fulfilment stays manual.",
   },
   licence_status_lookup: {
     id: "licence-status-lookup",
@@ -97,7 +97,7 @@ export const SELF_SERVE_OFFERS = {
     page: "https://drinkedin.net/embed/bars-near",
     paymentLink: "",
     blurb:
-      "An embeddable list of nearby listed places, for a website or blog. The install snippet on the product page loads an iframe from drinkedin.net. The list and the DrinkedIn attribution backlink are rendered inside that iframe, not in your page. A small script at https://drinkedin.net/embed/bars-near.js can build the same iframe and pass data-lat and data-lng, or ask the browser for a location. The script only sets the iframe src to an https://drinkedin.net URL. Payment is not configured yet, so the no-branding tier stays locked.",
+      "An embeddable list of nearby listed places for a website or blog: paste one snippet and the list loads in an iframe from drinkedin.net, with a DrinkedIn attribution link inside the frame. It can use a fixed point or ask the visitor's browser for a location. Payment is not configured yet, so the no-branding tier stays locked.",
   },
   listing_check: {
     id: "listing-check",

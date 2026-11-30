@@ -168,14 +168,18 @@
         <section class="ledger" aria-label="Data on file">
             <div class="shell">
                 <ul class="ledger-row">
-                    <li><b>4,351</b><span>licensed premises in the Bars data feed</span></li>
+                    <li><b>4,214</b><span>validated premises in the Bars data feed</span></li>
                     <li><b>9,442</b><span>cocktail recipes</span></li>
+                    <li><b>2,728</b><span>cities and towns with a bar page, in 4 countries</span></li>
                 </ul>
                 <p class="ledger-note">
-                    Measured 25 October 2026 from DrinkedIn's public API: licensed premises from
+                    Measured 30 November 2026 from DrinkedIn's public pages and API: validated premises from
                     <a href="https://drinkedin.net/api/data/v1/products" target="_blank" rel="noopener noreferrer">/api/data/v1/products</a>,
                     recipes from
-                    <a href="https://ai.drinkedin.net/api/cocktails/" target="_blank" rel="noopener noreferrer">/api/cocktails/</a>.
+                    <a href="https://ai.drinkedin.net/api/cocktails/" target="_blank" rel="noopener noreferrer">/api/cocktails/</a>,
+                    places from the
+                    <a href="https://drinkedin.net/bars/in/" target="_blank" rel="noopener noreferrer">bar index</a>
+                    (places with at least three venues).
                     We publish what we can count and nothing we can't.
                 </p>
             </div>
@@ -265,8 +269,10 @@
                         <article class="offer-group">
                             <h3>Bars and brands</h3>
                             <p>
-                                Bar and brand sponsorship has paused. If your venue&rsquo;s
-                                listing is wrong, or you want to talk about the data, write to us.
+                                DrinkedIn does not sell sponsorship or placement. To see what we
+                                publish about your venue and how it was validated, use
+                                <a href="https://drinkedin.net/bars/listing-check" target="_blank" rel="noopener noreferrer">Check your listing</a>.
+                                If something is wrong, or you want to talk about the data, write to us.
                             </p>
                         </article>
                     </div>
@@ -274,24 +280,23 @@
                     <article class="offer-group" id="self-serve">
                         <h3 id="self-serve-heading">Self-serve products</h3>
                         <p>
-                            Products we can turn on on drinkedin.net. Each one
-                            stays marked coming soon here until that feature is
-                            enabled in production. There is no live checkout
-                            from this page until a product is live and a real
-                            Payment Link has been pasted into the config.
+                            One-off and pay-as-you-go products built on the same
+                            register data. Each one opens on its own page on
+                            drinkedin.net, and any checkout happens there, not on
+                            this site. Anything not open yet is marked coming soon.
                         </p>
                         <div class="self-serve-list" id="self-serve-offers">
                         <article class="self-serve-item" id="list-scan" data-status="live">
                           <h4>Account-list scan</h4>
                           
-                          <p>Upload an account list and receive a matched extract from the registers DrinkedIn already publishes. A free preview of a few rows comes first; the full file is sold through a Payment Link once one is configured.</p>
+                          <p>Upload an account list and see how many rows match an official licence register, including how many matched rows have a lapsed, expired or missing licence. A free preview of a few rows comes first; the full matched file unlocks after payment on the scan page, which shows the price.</p>
                           <p><a href="https://drinkedin.net/data/list-scan" target="_blank" rel="noopener noreferrer">Open on drinkedin.net</a></p>
                           
                         </article>
                         <article class="self-serve-item" id="outlet-density" data-status="live">
                           <h4>Outlet density extract</h4>
                           
-                          <p>A one-off extract of on-premise outlets (bars, pubs and similar) taken from official licence registers. Each row has the outlet's coordinates, its licence source, and the date we last read that register, so you can say it was on the register as of that date. A methods note comes with the file. Nothing in the extract is an estimate, and no per-capita figure is supplied. Three tiers, one price each: Academic, Government and Commercial; prices are listed on the order page. After payment the extract is generated for your order from the existing extract script. It is not delivered automatically by the order page. Fulfilment stays manual.</p>
+                          <p>A one-off extract of on-premise outlets (bars, pubs and similar) taken from official licence registers. Each row has the outlet's coordinates, its licence source, and the date we last read that register, so you can say it was on the register as of that date. A methods note comes with the file. Nothing in the extract is an estimate, and no per-capita figure is supplied. Three tiers, one price each: Academic, Government and Commercial; prices are listed on the order page. Each extract is prepared for your order after payment, so it is not an instant download. Fulfilment stays manual.</p>
                           <p><a href="https://drinkedin.net/data/outlet-density" target="_blank" rel="noopener noreferrer">Order on drinkedin.net</a></p>
                           
                         </article>
@@ -326,7 +331,7 @@
                         <article class="self-serve-item" id="bars-near-widget" data-status="live">
                           <h4>Bars near here widget</h4>
                           
-                          <p>An embeddable list of nearby listed places, for a website or blog. The install snippet on the product page loads an iframe from drinkedin.net. The list and the DrinkedIn attribution backlink are rendered inside that iframe, not in your page. A small script at https://drinkedin.net/embed/bars-near.js can build the same iframe and pass data-lat and data-lng, or ask the browser for a location. The script only sets the iframe src to an https://drinkedin.net URL. Payment is not configured yet, so the no-branding tier stays locked.</p>
+                          <p>An embeddable list of nearby listed places for a website or blog: paste one snippet and the list loads in an iframe from drinkedin.net, with a DrinkedIn attribution link inside the frame. It can use a fixed point or ask the visitor's browser for a location. Payment is not configured yet, so the no-branding tier stays locked.</p>
                           <p><a href="https://drinkedin.net/embed/bars-near" target="_blank" rel="noopener noreferrer">Open on drinkedin.net</a></p>
                           
                         </article>
@@ -343,7 +348,7 @@
                     <p class="price-asof">
                         Prices as listed on
                         <a href="https://drinkedin.net/pricing" target="_blank" rel="noopener noreferrer">drinkedin.net/pricing</a>
-                        on 25 October 2026; that page is authoritative.
+                        and the product pages on 30 November 2026; those pages are authoritative.
                     </p>
                 </div>
             </div>
@@ -382,9 +387,12 @@
                     <p>
                         Add <code>https://ai.drinkedin.net/mcp/night-out</code> to any MCP
                         client for free night-out plans. The paid bar data lives on
-                        <code>https://ai.drinkedin.net/mcp</code> and over REST. The old
-                        agent-bar tools on that server are deprecated on 1 November 2026 and
-                        removed on 1 December 2026; skill.md has the changelog.
+                        <code>https://ai.drinkedin.net/mcp</code> and over REST. That server
+                        also finds real licensed premises near a point, plans the first stops
+                        of an evening, looks up a published cocktail recipe, shows what
+                        DrinkedIn publishes about a venue, and takes suggestions of venues to
+                        check. The tools left over from the retired agent bar are scheduled
+                        for removal on 1 December 2026; skill.md has the changelog.
                     </p>
                     <ul class="dev-links">
                         <li>
@@ -448,7 +456,7 @@
                     <li>
                         <h3>A stop in someone's night out</h3>
                         <p>
-                            Plans from the listed Night Out connector carry no sponsored stops
+                            Night Out plans carry no sponsored stops
                             and no paid ranking. A
                             venue is on a route because it is close, fits the kind of night
                             asked for, and passed our checks.
@@ -494,12 +502,15 @@
                 <p>
                     Night Out is new: it went live on 21 October 2026. <strong>Coverage
                     varies by area and is growing</strong>; where we have too few validated
-                    venues, the planner says so rather than filling the gap.
+                    venues, the planner says so rather than filling the gap. On 30 November 2026
+                    its guide named places such as New York, Brooklyn, Chicago, Los Angeles,
+                    San Francisco, Austin, Miami, Denver and Madrid; an address elsewhere works
+                    when there are validated venues nearby.
                 </p>
                 <p>
                     The bar data is for sale, and as of 25 October 2026 it has not had a paying
                     customer yet. The agent bar we used to run is retired: its pages are offline and its
-                    tools are removed on 1 December 2026. We're telling you up front because
+                    remaining tools are scheduled for removal on 1 December 2026. We're telling you up front because
                     you'd find out, and a partner who only learns the caveats after signing is
                     a partner we've lost.
                 </p>
