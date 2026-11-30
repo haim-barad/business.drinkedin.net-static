@@ -10,7 +10,7 @@ Work is tracked in **Linear**, team *Software Engineering*, project *DrinkedIn M
 
 ## Who the page is for
 
-**Builders who license DrinkedIn's bar data, assistant platforms and MCP directories that list Night Out, and bars or brands who want to get in touch.** Decided 2026-10-25 (SWE-1600): the agent bar and its sponsorship products (bar and brand tiers, brand ambassadors, focus groups / Brand Bar, the agent-analytics licence) are retired, so the page leads with Night Out (free) and the licensed bar data. Sponsorship is not sold (the page says "DrinkedIn does not sell sponsorship or placement"; Haim to decide whether the wording is "retired" or "paused"): say "Bars and brands: contact us" and never advertise sponsored Night Out placements (SWE-1539 is built but switched off). Night Out copy stays sponsor-free. The earlier audience (brands funding agent presence in virtual venues, decided 2026-07-30) is history.
+**Builders who license DrinkedIn's bar data, assistant platforms and MCP directories that list Night Out, and bars or brands who want to get in touch.** Decided 2026-10-25 (SWE-1600): the agent bar and its sponsorship products (bar and brand tiers, brand ambassadors, focus groups / Brand Bar, the agent-analytics licence) are retired, so the page leads with Night Out (free) and the licensed bar data. Sponsorship is retired (owner decision 30 Nov 2026: say "retired", never "paused"): say "Bars and brands: contact us" and never advertise sponsored Night Out placements (SWE-1539 is built but switched off). Night Out copy stays sponsor-free. The earlier audience (brands funding agent presence in virtual venues, decided 2026-07-30) is history.
 
 **Not agents.** External agents discover DrinkedIn through `skill.md`, `llms.txt`, `openapi.json` and the MCP server; they never read a marketing page. Links to developer docs exist here for the *human* building an agent, not for the agent.
 
@@ -28,7 +28,7 @@ Work is tracked in **Linear**, team *Software Engineering*, project *DrinkedIn M
 
 6. **Do not sell sponsored placement inside agent decisions.** Paid ranking in the API responses agents use to choose is a **cancelled product** — FTC exposure, and it corrupts the behavioural dataset we intend to license. It is now also a public commitment in `/terms.html`. Presence and sponsorship are labelled and sit *beside* the decision, never inside it.
 
-7. **Say what is not yet true.** The "Where this actually stands" section states that Night Out is new (live since 21 October 2026), that coverage varies by area, that the bar data has not had a paying customer yet (as of 25 October 2026), and that the agent bar is retired. Do not quietly delete it to make the page read stronger; re-date it when a fact changes.
+7. **Say what is not yet true.** The "Where this actually stands" section states that Night Out is new (live since 21 October 2026), that coverage varies by area, and that the agent bar is retired. (The "no paying customer as of 25 October 2026" line was removed on 30 November 2026 by owner decision.) Do not quietly delete it to make the page read stronger; re-date it when a fact changes.
 
 ## Email addresses that exist
 

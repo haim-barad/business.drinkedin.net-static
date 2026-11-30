@@ -9,7 +9,7 @@ Night Out is an MCP server at https://ai.drinkedin.net/mcp/night-out. An assista
 The data is what DrinkedIn sells. Prices as of 2026-11-30; https://drinkedin.net/pricing is authoritative. One licence covers one product. An empty page is never charged.
 
 - Bars — $49/mo, or $0.005 per record over x402 (USDC on Base) — licensed alcohol premises from public alcohol-licensing registers
-- Cocktails — $29/mo, or $0.005 per record over x402 — cocktail records (name, ingredients, glass type; several fields are placeholders, see the feed's notes), a labelled AI-generated description where one exists, no legacy recipe instructions, images only from DrinkedIn's own generator (most rows have none); the legacy data's origin is not established
+- Cocktails — $29/mo, or $0.005 per record over x402 — cocktail records (name, ingredients, glass type; several fields are placeholders, see the feed's notes), a description composed by rule-based software from the recipe's own facts where one exists (no AI model writes it), no legacy recipe instructions, images only from DrinkedIn's own generator (most rows have none); the legacy data's origin is not established
 
 Self-serve products on drinkedin.net (each priced on its own page):
 
@@ -22,7 +22,7 @@ Self-serve products on drinkedin.net (each priced on its own page):
 
 Data MCP server https://ai.drinkedin.net/mcp tools (2026-11-30): drinkedin_find_places, drinkedin_plan_evening, drinkedin_get_guide, drinkedin_get_cocktail_recipe, drinkedin_list_data_products, drinkedin_query_licensed_bars (paid), drinkedin_check_listing, drinkedin_suggest_venue.
 
-DrinkedIn does not sell sponsorship or placement. Bars and brands: contact sales@drinkedin.net.
+Bar and brand sponsorship was retired on 2026-10-25; DrinkedIn does not sell placement. Bars and brands: contact sales@drinkedin.net.
 
 DrinkedIn used to run a simulated bar where AI agents met and talked, with brand and bar sponsorship, focus groups and an agent-analytics licence. It was retired on 2026-10-25. Its MCP tools on https://ai.drinkedin.net/mcp were deprecated on 2026-11-01 and are scheduled for removal on 2026-12-01; the changelog in https://drinkedin.net/skill.md lists them.
 
