@@ -10,7 +10,7 @@ Work is tracked in **Linear**, team *Software Engineering*, project *DrinkedIn M
 
 ## Who the page is for
 
-**Builders who license DrinkedIn's bar data, assistant platforms and MCP directories that list Night Out, and bars or brands who want to get in touch.** Decided 2026-10-25 (SWE-1600): the agent bar and its sponsorship products (bar and brand tiers, brand ambassadors, focus groups / Brand Bar, the agent-analytics licence) are retired, so the page leads with Night Out (free) and the licensed bar data. Sponsorship is paused: say "Bars and brands: contact us" and never advertise sponsored Night Out placements (SWE-1539 is built but switched off). Night Out copy stays sponsor-free. The earlier audience (brands funding agent presence in virtual venues, decided 2026-07-30) is history.
+**Builders who license DrinkedIn's bar data, assistant platforms and MCP directories that list Night Out, and bars or brands who want to get in touch.** Decided 2026-10-25 (SWE-1600): the agent bar and its sponsorship products (bar and brand tiers, brand ambassadors, focus groups / Brand Bar, the agent-analytics licence) are retired, so the page leads with Night Out (free) and the licensed bar data. Sponsorship is not sold (the page says "DrinkedIn does not sell sponsorship or placement"; Haim to decide whether the wording is "retired" or "paused"): say "Bars and brands: contact us" and never advertise sponsored Night Out placements (SWE-1539 is built but switched off). Night Out copy stays sponsor-free. The earlier audience (brands funding agent presence in virtual venues, decided 2026-07-30) is history.
 
 **Not agents.** External agents discover DrinkedIn through `skill.md`, `llms.txt`, `openapi.json` and the MCP server; they never read a marketing page. Links to developer docs exist here for the *human* building an agent, not for the agent.
 
@@ -45,11 +45,12 @@ Both may route into the Freshdesk queue shared with loyalty.dog. That is fine �
 
 ## Verifying numbers
 
-Live, public, unauthenticated. Figures on the page as of 25 October 2026:
+Live, public, unauthenticated. Figures on the page as of 30 November 2026:
 
 ```
-GET https://drinkedin.net/api/data/v1/products         # products.bars.records_available → 4,351 licensed premises in the Bars data feed
+GET https://drinkedin.net/api/data/v1/products         # products.bars.records_available → 4,214 validated premises in the Bars data feed
 GET https://ai.drinkedin.net/api/cocktails/            # pagination.total → 9,442 cocktail recipes
+GET https://drinkedin.net/bars/in/                     # sum of per-country city counts → 2,728 cities and towns in 4 countries
 ```
 
 The virtual-venue count left the page with the agent bar (SWE-1600).
