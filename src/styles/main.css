@@ -985,7 +985,15 @@ p:last-child { margin-bottom: 0; }
         padding: 0;
         border: 0;
     }
-    .offer-table td.price { text-align: right; }
+    /* "$49/mo" fits on one line. The annual bulk price does not, and nowrap
+       plus the 8.5rem column pushed the page wider than the phone. 7.4rem
+       wraps it after "per", so "12-month" stays on one line. */
+    .offer-table td.price {
+        white-space: normal;
+        width: auto;
+        max-width: 7.4rem;
+        text-align: right;
+    }
     .offer-table td:last-child { grid-column: 1 / -1; margin-top: 6px; }
 }
 
